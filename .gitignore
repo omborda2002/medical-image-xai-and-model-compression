@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# PyTorch model weights
+*.pth
+*.pt
+*.onnx
+
+# Datasets (large files - download separately)
+data/
+mvtec_balanced_advanced/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+tmp_prune.pth
+*.tmp
+
+# Results are tracked (but generated images can be regenerated)
+# Uncomment below if you don't want to track result images:
+# results/
